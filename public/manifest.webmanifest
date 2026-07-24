@@ -1,0 +1,20 @@
+{
+  "name": "Wilson Adventure",
+  "short_name": "Adventure",
+  "description": "The Wilson family's road trip companion",
+  "id": "/wilson-adventure/",
+  "start_url": "/wilson-adventure/",
+  "scope": "/wilson-adventure/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f2e9",
+  "theme_color": "#10271f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
